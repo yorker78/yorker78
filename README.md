@@ -2,7 +2,7 @@
 
 Software engineer with production experience at Equifax and ADT and a recently completed M.S. in Machine Learning. I build backend systems and the ML pipelines that run on them.
 
-[Portfolio](https://billyyork.com) | [LinkedIn](https://www.linkedin.com/in/billy-york/)
+[Portfolio](https://www.billyyork.com) | [LinkedIn](https://www.linkedin.com/in/billy-york/)
 
 ## Featured projects
 
